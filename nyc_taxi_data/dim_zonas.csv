@@ -1,0 +1,67 @@
+zona_id,nombre,distrito,lat,lon,tipo
+1,Newark Airport,EWR,40.6895,-74.1745,aeropuerto
+4,Alphabet City,Manhattan,40.7264,-73.9773,residencial
+12,Battery Park,Manhattan,40.7027,-74.0159,turismo
+13,Battery Park City,Manhattan,40.7117,-74.0159,residencial
+24,Bloomingdale,Manhattan,40.7831,-73.9712,residencial
+41,Central Park,Manhattan,40.7851,-73.9683,turismo
+42,Central Pk West,Manhattan,40.7791,-73.9786,residencial_lujo
+43,Charlotte,Staten Island,40.576,-74.1167,residencial
+45,Chinatown,Manhattan,40.7158,-73.997,turismo
+48,Clinton East,Manhattan,40.7621,-73.9927,residencial
+50,Clinton West,Manhattan,40.7648,-73.9993,residencial
+68,East Chelsea,Manhattan,40.7465,-74.0014,residencial_lujo
+74,East Harlem North,Manhattan,40.7984,-73.9389,residencial
+75,East Harlem South,Manhattan,40.7944,-73.9398,residencial
+79,East Village,Manhattan,40.7264,-73.9815,entretenimiento
+87,Financial District N,Manhattan,40.7098,-74.0124,negocios
+88,Financial District S,Manhattan,40.7048,-74.0124,negocios
+90,Flatbush/Ditmas Park,Brooklyn,40.6406,-73.9607,residencial
+100,Garment District,Manhattan,40.7505,-73.9934,negocios
+107,Gramercy,Manhattan,40.7386,-73.984,residencial_lujo
+113,Greenwich Village N,Manhattan,40.734,-74.0018,turismo
+114,Greenwich Village S,Manhattan,40.7282,-74.0037,turismo
+116,Hamilton Heights,Manhattan,40.8209,-73.9491,residencial
+120,Highbridge Pk,Manhattan,40.8434,-73.9291,residencial
+125,Hudson Sq,Manhattan,40.7269,-74.009,negocios
+127,Inwood Hill Park,Manhattan,40.8687,-73.9283,residencial
+128,Jackson Heights,Queens,40.7557,-73.8831,residencial
+132,JFK Airport,Queens,40.6413,-73.7781,aeropuerto
+138,LaGuardia Airport,Queens,40.7769,-73.874,aeropuerto
+140,Lenox Hill East,Manhattan,40.7681,-73.9586,residencial_lujo
+141,Lenox Hill West,Manhattan,40.7681,-73.9641,residencial_lujo
+142,Lincoln Square E,Manhattan,40.7739,-73.9831,turismo
+143,Lincoln Square W,Manhattan,40.7739,-73.9896,turismo
+144,Little Italy/NoLiTa,Manhattan,40.7218,-73.9971,turismo
+148,Lower East Side,Manhattan,40.7157,-73.9863,entretenimiento
+151,Manhattan Beach,Brooklyn,40.5816,-73.9399,residencial
+158,Meatpacking/WVil,Manhattan,40.7407,-74.0072,entretenimiento
+161,Midtown Center,Manhattan,40.7549,-73.984,negocios
+162,Midtown East,Manhattan,40.7549,-73.9724,negocios
+163,Midtown North,Manhattan,40.7615,-73.984,negocios
+164,Midtown South,Manhattan,40.7486,-73.9874,negocios
+166,Morningside Heights,Manhattan,40.8099,-73.9606,residencial
+170,Murray Hill,Manhattan,40.7485,-73.9773,residencial_lujo
+186,Penn Station/MSG,Manhattan,40.7505,-73.9934,transporte
+194,Riverdale/Fieldston,Bronx,40.8976,-73.9107,residencial_lujo
+202,Roosevelt Island,Manhattan,40.7614,-73.9496,residencial
+209,Seaport,Manhattan,40.7065,-74.0035,turismo
+211,SoHo,Manhattan,40.7233,-74.003,turismo
+224,Sutton Place/Turtle Bay,Manhattan,40.7549,-73.9625,residencial_lujo
+229,Times Sq/Theatre Dist,Manhattan,40.758,-73.9855,turismo
+230,TriBeCa/Civic Center,Manhattan,40.7163,-74.0086,turismo
+231,Two Bridges/Seward Pk,Manhattan,40.7143,-73.9896,residencial
+232,UN/Turtle Bay S,Manhattan,40.7506,-73.968,negocios
+233,Union Sq,Manhattan,40.7359,-73.9911,turismo
+234,Upper East Side N,Manhattan,40.7791,-73.9533,residencial_lujo
+236,Upper East Side S,Manhattan,40.7681,-73.9533,residencial_lujo
+237,Upper West Side N,Manhattan,40.7974,-73.968,residencial_lujo
+238,Upper West Side S,Manhattan,40.7858,-73.9796,residencial_lujo
+239,Van Cortlandt Village,Bronx,40.8907,-73.8897,residencial
+243,Washington Hts N,Manhattan,40.8512,-73.9347,residencial
+244,Washington Hts S,Manhattan,40.8401,-73.9401,residencial
+246,West Chelsea/Hudson Yd,Manhattan,40.7528,-74.0037,negocios
+249,West Village,Manhattan,40.734,-74.0072,turismo
+261,World Trade Center,Manhattan,40.7127,-74.0134,turismo
+262,Yorkville East,Manhattan,40.7742,-73.9467,residencial_lujo
+263,Yorkville West,Manhattan,40.7742,-73.9533,residencial_lujo
